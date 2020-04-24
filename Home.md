@@ -1,1 +1,1 @@
-``Welcome to the projetfinal-visualisation wiki!
+``Welcome to the projetfinal-visualisation wiki: cahier d'avancement``
