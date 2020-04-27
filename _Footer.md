@@ -1,3 +1,3 @@
-RAPPORT D'AVANCEMENT DU PROJET DES DONNÉES SUR LE CHÔMAGE DANS LA ZONE CEDEAO
+RAPPORT D’AVANCEMENT DU PROJET DES DONNEES SUR LE CHOMAGE DANS LA ZONE CEDEAO
 Choix d'un sujet
-
+Comme le projet doit être basé sur des officielles de la CEDEAO. Nons avons commencé par réfléchir sur un sujet/problème dans cet espace ainsi on est tombé d’accord en premier temps sur comme sujet la pauvreté dans la zone CEDEAO. D’abord avant de chercher quoique ce soit, on a essayé de trouver des données sur la pauvreté pour avoir une idée bien ordonnée de l’ensemble des données et leurs disponibilités. Les premières données issues de nos recherches 
